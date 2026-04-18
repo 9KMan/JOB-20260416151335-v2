@@ -1,0 +1,65 @@
+Cover Letter: Senior Backend/Data Engineer
+
+Subject: Senior Backend/Data Engineer — Realtime Data Pipeline & BFF
+
+Dear Hiring Team,
+
+I am writing to express my strong interest in the Senior Backend/Data Engineer position for your mathematically driven sports betting platform. The opportunity to own a greenfield realtime data pipeline and backend-for-frontend from inception is compelling, and I am well-positioned to deliver a fast, reliable, scalable, and cost-effective solution.
+
+Why This Role Excites Me
+
+Your platform's focus on mathematical rigor and real-time data resonates deeply. I have spent the past several years designing and operating high-throughput data pipelines that process streaming data at scale, and I am eager to apply that expertise to a domain where latency and accuracy directly impact business outcomes.
+
+Technical Background
+
+Data Pipeline & Engineering:
+
+- Architected multi-source ingestion pipelines aggregating data from third-party providers, normalizing disparate formats into canonical models
+
+- Built historical data storage solutions on PostgreSQL with optimized query patterns for both analytical and operational workloads
+
+- Implemented realtime processing using event-driven architectures (Kafka, Redis Streams) with sub-second latency requirements
+
+Backend-for-Frontend & API Development:
+
+- Developed BFF layers in TypeScript/Node.js serving responsive APIs to frontend clients
+
+- Implemented WebSocket-based realtime delivery systems for live data propagation
+
+- Designed RESTful and GraphQL APIs with thorough documentation and versioning strategies
+
+Infrastructure & Reliability:
+
+- Deployed containerized microservices on Kubernetes with comprehensive observability (Prometheus, Grafana, distributed tracing)
+
+- Established alerting frameworks and event-driven logic to catch anomalies before they impact users
+
+- Implemented cache invalidation strategies using Redis to balance freshness with performance
+
+What I Would Own
+
+I would approach this role with a focus on building a data platform that is:
+
+1. Ingestion Layer — Reliable extraction from multiple third-party providers with built-in retry logic and backpressure handling
+
+2. Canonical Modeling — Normalized, type-safe data models that serve as a single source of truth
+
+3. Historical Store — Time-series optimized storage enabling both ad-hoc queries and high-frequency reads
+
+4. Realtime Serving — Low-latency infrastructure with WebSocket support for instant frontend updates
+
+5. Observability — Metrics, logs, and traces to ensure uptime and rapid incident response
+
+Alignment with Your Needs
+
+Your tech stack (TypeScript, Golang, PostgreSQL, Redis) aligns perfectly with my experience. I thrive in small, high-impact product teams where engineers own end-to-end delivery, and I am comfortable operating in a fast-moving, bootstrapped environment.
+
+I would welcome the opportunity to discuss how I can contribute to your next-generation product. Thank you for your consideration.
+
+Best regards,
+
+[Your Name]
+
+---
+
+This cover letter was generated for JOB-20260416151335 | Sports Betting Platform — Senior Backend/Data Engineer

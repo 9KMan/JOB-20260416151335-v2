@@ -1,0 +1,37 @@
+Your job is to build a complete production submission for job_id=JOB-20260416151335.
+
+CRITICAL: A build is NOT complete until BOTH of these exist:
+  (A) Code pushed to github.com/9KMan/<job_id> — full production codebase
+  (B) PROPOSAL.md AND COVER_LETTER.txt written to /home/deploy/.hermes/proposals/<job_id>-proposal.md and /home/deploy/.hermes/proposals/<job_id>-cover-letter.txt
+
+STEP-BY-STEP EXECUTION:
+
+1. Read /home/deploy/squad/build-worker/JOB-20260416151335/TASK.txt — contains full job description (client, tech stack, requirements, budget, URL)
+
+2. Create GitHub repo:
+   - Run: curl -X POST -H "Authorization: token $GITHUB_TOKEN" -d '{"name":"JOB-20260416151335","description":"Build submission for JOB-20260416151335","public":true}' https://api.github.com/user/repos
+   - Replace $GITHUB_TOKEN with token from ~/.netrc (github.com password)
+
+3. Build the complete codebase:
+   - Flask/FastAPI backend with all job requirements
+   - Vue3 frontend (or appropriate frontend for the tech stack)
+   - Docker setup, tests, README, production-ready code
+   - Push to the new GitHub repo
+
+4. Write proposal documents:
+   - PROPOSAL.md → /home/deploy/.hermes/proposals/JOB-20260416151335-proposal.md
+   - COVER_LETTER.txt → /home/deploy/.hermes/proposals/JOB-20260416151335-cover-letter.txt
+
+5. VERIFY both exist:
+   - GitHub repo has code (check: curl -s https://api.github.com/repos/9KMan/JOB-20260416151335)
+   - Both files exist in /home/deploy/.hermes/proposals/
+
+6. ONLY THEN advance to DRAFT:
+   python3 /home/deploy/.hermes/scripts/job-advance JOB-20260416151335 DRAFT build
+
+   If verification fails, DO NOT advance. Log the issue and check in instead.
+
+Check in every 4 hours:
+   python3 /home/deploy/.hermes/scripts/job-checkin JOB-20260416151335 <note>
+
+START NOW — read /home/deploy/squad/build-worker/JOB-20260416151335/TASK.txt, then execute all steps above.
